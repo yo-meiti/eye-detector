@@ -4,6 +4,8 @@
 ![License](https://img.shields.io/badge/license-MIT-green.svg)
 ![Platform](https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey.svg)
 
+[🇮🇷 **فارسی**](README_fa.md) | **English**
+
 Real-time eye state detection using webcam, MediaPipe Face Landmarker, and PySide6 GUI.
 
 ## Features
