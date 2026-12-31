@@ -23,7 +23,7 @@ Real-time eye state detection using webcam, MediaPipe Face Landmarker, and PySid
 
 ## Screenshots
 
-![GUI Preview](docs/gui-preview.png) <!-- Add screenshot if available -->
+![GUI Preview](gui-preview.png) <!-- Add screenshot if available -->
 
 ## Requirements
 
